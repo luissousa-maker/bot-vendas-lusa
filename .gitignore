@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+*.egg
+*.log
+*.sqlite3
+*.db
+*.session
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+&&/
+source/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# User data
+user_data/
+
+# Other
+*.bak
+*.swp
+*.swo
+
+# Ignore Chrome/Browser user data
+user_data/
